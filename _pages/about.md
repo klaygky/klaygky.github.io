@@ -1,166 +1,174 @@
 ---
+layout: homepage
 permalink: /
-title: ""
-excerpt: ""
-author_profile: true
-redirect_from: 
+title: "Keyu Guo"
+excerpt: "Keyu Guo is a Ph.D. student at Chang’an University working on visual grounding, multimodal learning, and computer vision. Keyu was a visiting Ph.D. student at Politecnico di Milano from November 2025 to November 2026."
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<div class="shell">
+  <div id="profile" class="legacy-anchor" aria-hidden="true"></div>
+  <section class="hero" id="about-me" aria-labelledby="hero-title">
+    <div class="hero-identity">
+      <h1 id="hero-title">{{ site.author.name | escape }} <span lang="zh-Hans">郭柯宇</span></h1>
+      <p class="hero-field">Computer Vision &amp; Multimodal Learning</p>
+    </div>
+    <figure class="profile-figure">
+      <img src="{{ '/images/home-portrait.webp' | relative_url }}" alt="Illustrated profile portrait" width="740" height="1110" fetchpriority="high">
+      <figcaption><span>Xi’an, China</span><span class="location-divider" aria-hidden="true">·</span><span>Milan, Italy</span></figcaption>
+    </figure>
+    <div class="hero-bio">
+      <div class="bio">
+        <p>Hi<span lang="zh-Hans">，大家好，我叫郭柯宇。</span></p>
+        <p>I am a Ph.D. student in <strong>Traffic Information Engineering and Control</strong> at <a href="https://www.chd.edu.cn/">Chang’an University</a> and a member of the <a href="http://vlp.chd.edu.cn/">Visual Language Perception (VLP) Team</a>. I am supervised by <a href="https://js.chd.edu.cn/xxgcxy/shs/main.psp">Prof. Huansheng Song (<span lang="zh-Hans">宋焕生</span>)</a> and co-supervised by <a href="https://js.chd.edu.cn/sjkxyrgzn/ssj102">Prof. Shijie Sun (<span lang="zh-Hans">孙士杰</span>)</a>.</p>
+        <p>From November 2025 to November 2026, I was a visiting Ph.D. student at <a href="https://www.polimi.it/en/">Politecnico di Milano</a>. During the visit, I worked with <a href="https://boracchi.faculty.polimi.it/">Prof. Giacomo Boracchi</a> and received support from the <strong>China Scholarship Council (CSC)</strong>.</p>
+      </div>
+      <p class="research-interests">My <strong>research interests</strong> include visual grounding, multimodal learning, multi-object tracking, and medical anomaly detection.</p>
+      <ul class="profile-links" role="list" aria-label="Email and research profiles">
+        <li><a href="mailto:{{ site.author.email | escape }}">Email</a></li>
+        <li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>
+        <li><a href="{{ site.author.orcid | escape }}">ORCID</a></li>
+        <li><a href="{{ site.author.researchgate | escape }}">ResearchGate</a></li>
+      </ul>
+    </div>
+  </section>
 
-<span class='anchor' id='about-me'></span>
+  <div id="-news" class="legacy-anchor" aria-hidden="true"></div>
+  <section class="section split-section" id="news" aria-labelledby="news-title">
+    <h2 id="news-title">News</h2>
+    <ul class="news-list" role="list">
+      {% for item in site.data.home_news %}
+        {% include home-news-item.html item=item %}
+      {% endfor %}
+    </ul>
+  </section>
 
-## **Nice to meet you, I am Keyu Guo (郭柯宇)!**
+  <div id="-selected-publications" class="legacy-anchor" aria-hidden="true"></div>
+  <section class="section publications" id="publications" aria-labelledby="publications-title">
+    <div class="section-heading">
+      <h2 id="publications-title">Selected publications</h2>
+      <a class="line-link" href="{{ site.author.googlescholar | escape }}">Full list on Google Scholar <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+    <ul class="paper-list" role="list">
+      {% for paper in site.data.home_publications %}
+        <li>
+          <article class="paper{% if forloop.first %} paper--lead{% endif %}">
+            <div class="paper-figure">
+              <img src="{{ paper.image | relative_url }}" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="paper-copy">
+              <p class="paper-venue">{{ paper.venue | escape }}</p>
+              <h3>
+                <a href="{{ paper.url | escape }}">
+                  {{ paper.title | escape }} <span class="arrow paper-arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="paper-authors"><strong>{{ site.author.name | escape }}</strong>, {{ paper.coauthors | escape }}</p>
+            </div>
+          </article>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
 
-I am a Ph.D. student at **[Chang’an University](https://www.chd.edu.cn/)**, majoring in **Traffic Information Engineering and Control**, and a member of the **[Visual Language Perception (VLP) Team](http://vlp.chd.edu.cn/)**, supervised by **[Prof. Huansheng Song (宋焕生)](https://js.chd.edu.cn/xxgcxy/shs/main.psp)** and co-supervised by **[Prof. Shijie Sun (孙士杰)](https://js.chd.edu.cn/sjkxyrgzn/ssj102)**.  
-In **2025**, supported by the **China Scholarship Council (CSC) scholarship**, I am a visiting Ph.D. student at **[Politecnico di Milano](https://www.polimi.it/en/)**, working closely with **[Prof. Giacomo Boracchi](https://boracchi.faculty.polimi.it/)**.
+  <div class="section credentials">
+    <div>
+      <div id="-educations" class="legacy-anchor" aria-hidden="true"></div>
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ol class="timeline" role="list">
+          <li>
+            <span class="entry-date">Nov 2025 – Nov 2026</span>
+            <div><strong>Visiting Ph.D. Student</strong><span>Politecnico di Milano · Milan, Italy</span></div>
+          </li>
+          <li>
+            <span class="entry-date">Sep 2022 – Present</span>
+            <div><strong>Ph.D. Student</strong><span>Chang’an University · Xi’an, China</span></div>
+          </li>
+          <li>
+            <span class="entry-date">Sep 2018 – Jun 2022</span>
+            <div><strong>Bachelor’s Degree</strong><span>Chang’an University · Xi’an, China</span></div>
+          </li>
+        </ol>
+      </section>
+    </div>
+    <div>
+      <div id="-honors-and-awards" class="legacy-anchor" aria-hidden="true"></div>
+      <section id="awards" aria-labelledby="awards-title">
+        <h2 id="awards-title">Honors &amp; awards</h2>
+        <ol class="timeline timeline--awards" role="list">
+          <li>
+            <time class="entry-date" datetime="2026-10">Oct 2026</time>
+            <div><strong>National Scholarship</strong></div>
+          </li>
+          <li>
+            <time class="entry-date" datetime="2025-05">May 2025</time>
+            <div><strong>China Scholarship Council (CSC) Scholarship</strong><span>China-Built High-Level University Consortium Program</span></div>
+          </li>
+          <li>
+            <time class="entry-date" datetime="2024-12">Dec 2024</time>
+            <div><strong>National Third Prize</strong><span>China Graduate Contest on Smart-city Technology and Creative Design</span></div>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </div>
 
-My research interests include **multi-object tracking**, **multimodal learning**, **visual grounding**, and **medical anomaly detection**.
+  <div id="-services" class="legacy-anchor" aria-hidden="true"></div>
+  <section class="section service" id="academic-service" aria-labelledby="service-title">
+    <h2 id="service-title">Academic service</h2>
+    <div class="service-grid">
+      <section class="reviewer-group" aria-labelledby="journal-reviewer">
+        <h3 id="journal-reviewer">Journal reviewer</h3>
+        <ul class="service-list" role="list">
+          <li>IEEE Transactions on Circuits and Systems for Video Technology</li>
+          <li>Knowledge-Based Systems</li>
+          <li>Pattern Recognition</li>
+          <li>Neurocomputing</li>
+          <li>Information Fusion</li>
+          <li>Expert Systems with Applications</li>
+          <li>Image and Vision Computing</li>
+          <li>Computers &amp; Electrical Engineering</li>
+        </ul>
+      </section>
+      <div class="conference-column">
+        <section class="reviewer-group" aria-labelledby="conference-reviewer">
+          <h3 id="conference-reviewer">Conference reviewer</h3>
+          <ul class="service-list" role="list">
+            <li>IEEE International Conference on Multimedia and Expo <strong>(ICME)</strong></li>
+            <li>International Joint Conference on Neural Networks <strong>(IJCNN)</strong></li>
+            <li>Chinese Conference on Pattern Recognition and Computer Vision <strong>(PRCV)</strong></li>
+            <li>ACM International Conference on Multimedia <strong>(ACM MM)</strong></li>
+          </ul>
+        </section>
+        <section class="chair-role" aria-labelledby="chair-title">
+          <h3 id="chair-title">Session chair</h3>
+          <p>IEEE World Congress on Computational Intelligence <strong>(WCCI 2026)</strong></p>
+        </section>
+      </div>
+    </div>
+  </section>
 
-
-
-# 🔥 News
-- *2026.10*: &nbsp;🎉🎉 One first author paper accpeted by Information Processing & Management (SCI Q1, IF:8.1)!
-- *2026.08*: &nbsp;🎉🎉 One co-author paper accpeted by Pattern Recognition (SCI Q1, IF:9.1)!  (congrates Hongkai)
-- *2026.08*: &nbsp;🎉🎉 One first author paper accpeted by Pattern Recognition (SCI Q1, IF:9.1)! 
-- *2026.06*: &nbsp;🎉🎉 One first author paper accpeted by Information fusion (SCI Q1, IF:17.4)! 
-- *2026.04*: &nbsp;🎉🎉 One first author paper accpeted by ESWA (SCIQ1, IF:9.4)!
-- *2026.03*: &nbsp;🎉🎉 One co-first author paper accpeted by IJCNN 2026 (CCF-C, Core B)!  (congrates Hanke)
-- *2026.02*: &nbsp;🎉🎉 One co-author paper accpeted by IEEE TIP (SCI Q1, CCF-A, IF:13.7)! (congrates Hongkai)
-- *2026.02*: &nbsp;🎉🎉 One first author paper accpeted by Neurocomputing (SCI Q1, IF:6.7)! 
-- *2026.01*: &nbsp;🎉🎉 Two co-first author paper accpeted by ICASSP 2026 (CCF-B, Core A)! (congrates Hongkai and Huize)
-- *2025.11*: &nbsp;🎉🎉 One co-author paper accpeted by IJTST (SCI Q1, IF:4.8)! (congrates Hongkai)
-- *2025.08*: &nbsp;🎉🎉 One first author paper accpeted by Information fusion (SCI Q1, IF:15.5)! 
-- *2025.05*: &nbsp;🎉🎉 One co-author paper accpeted by ICMR 2025 (CCF-B, Core B)! (congrates Yongle)
-- *2025.04*: &nbsp;🎉🎉 One first author paper accpeted by IJCNN 2025 (CCF-C, Core B)! 
-- *2025.02*: &nbsp;🎉🎉 One first author paper accpeted by CVPR 2025 (CCF-A, Core A\*)! 
-- *2025.01*: &nbsp;🎉🎉 One first author paper accpeted by Computers and electrical engineering (SCI Q1, IF:4.9)! 
-- *2024.12*: &nbsp;🎉🎉 One co-author paper accpeted by ICASSP 2025 (CCF-B, Core A)! (congrates Hongkai)
-
-
-# 📝 Selected publications 
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Information Processing & Management</div><img src='images/ipm.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-[PrismVG: Posterior State Fusion and Slot Evidence Verification for Monocular Multi-Object 3D Visual Grounding](https://www.sciencedirect.com/science/article/pii/S0306457326006497?dgcid=coauthor)
-
-**Keyu Guo**, Hongkai Wei, Tianyu Liang, Long Li, Xiangyu Song, Yu Luo, Shijie Sun, Huansheng Song
+  <div id="-invited-talks" class="legacy-anchor" aria-hidden="true"></div>
+  <section class="section split-section" id="talks" aria-labelledby="talks-title">
+    <h2 id="talks-title">Invited talks</h2>
+    <article class="talk">
+      <p class="entry-date"><time datetime="2026-06-03">3 Jun 2026</time> <span aria-hidden="true">/</span> University of Twente</p>
+      <h3>Towards Object-Centric and 3D-Aware Scene Understanding from Monocular Images</h3>
+      <p>Invited by Prof. Nicola Strisciuglio</p>
+    </article>
+  </section>
 </div>
-</div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition</div><img src='images/pr.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-[MedHyCLIP: Hyperbolic CLIP Adaptation for Universal Medical Anomaly Detection](https://www.sciencedirect.com/science/article/pii/S0031320326015463)
-
-**Keyu Guo**, Xinyi Wu, Hongkai Wei, Yongle Huang, Xiangyu Song, Shijie Sun, Yueming Shi, Huansheng Song, Nicola Strisciuglio
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Information fusion</div><img src='images/u2net.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-[U2ENet: Unified End-to-End Network for Monocular Image-based Single-object and Multi-object 3D Visual Grounding](https://www.sciencedirect.com/science/article/pii/S1566253526003945)
-  
-**Keyu Guo**, Hongkai Wei, Yongle Huang, Hongli Hu, Xiangyu Song, Shijie Sun, Yi Zhou, Huansheng Song, Nicola Strisciuglio
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ESWA</div><img src='images/eswa.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-[From Perception to Cognition: Unifying Multi-object 3D Visual Grounding and Dense Captioning in Monocular Images](https://www.sciencedirect.com/science/article/pii/S0957417426015708)
-  
-**Keyu Guo**, Yongle Huang, Hongkai Wei, Shijie Sun, Xiangyu Song, Mingtao Feng, Tiantian Wang, Shan Yu, Huansheng Song
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neurocomputing</div><img src='images/neuro.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-[ArgusNet: Understanding 3D scenes more like humans](https://www.sciencedirect.com/science/article/pii/S0925231226002924?via%3Dihub)
-
-**Keyu Guo**, Hongkai Wei, Yongle Huang, Xiangyu Song, Shijie Sun, Mingtao Feng, Huansheng Song, Jianxin Li, Yongjun Zhang
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Information fusion</div><img src='images/if.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Visual Grounding in 2D and 3D: A unified perspective and survey](https://www.sciencedirect.com/science/article/pii/S1566253525006979)
-
-**Keyu Guo**, Yongle Huang, Tinglei Jia, Xiangyu Song, Shijie Sun, Hongkai Wei, Xian-Feng Han, Shuwen Huang, Nicola Strisciuglio ,Shuyan Li
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCNN 2025</div><img src='images/ijcnn.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MSALNet: Capturing Contextual Relationships for Monocular 3D Visual Grounding](https://ieeexplore.ieee.org/document/11227744)
-
-**Keyu Guo**, Yongle Huang, Yongfeng Bu, Hongkai Wei, Shijie Sun, Xiangyu Song
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/cvpr.png' alt="sym" width="100%"></div></div>
-  
-<div class='paper-box-text' markdown="1">
-[Beyond Human Perception: Understanding Multi-Object World from Monocular View](https://openaccess.thecvf.com/content/CVPR2025/papers/Guo_Beyond_Human_Perception_Understanding_Multi-Object_World_from_Monocular_View_CVPR_2025_paper.pdf)
-
-**Keyu Guo**, Yongle Huang, Shijie Sun, Xiangyu Song, Mingtao Feng, Zedong Liu, Huansheng Song, Tiantian Wang, Jianxin Li, Naveed Akhtar, Ajmal Saeed Mian
-
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CAEE</div><img src='images/caee.png' alt="sym" width="100%"></div></div>
-  
-<div class='paper-box-text' markdown="1">
-[SmartTrack: Sparse multiple objects association with selective re-identification tracking](https://www.sciencedirect.com/science/article/pii/S004579062500059X)
-
-**Keyu Guo**, Shuwen Huang, Xiangyu Song, Shijie Sun, Huansheng Song, Yongfeng Bu
-
-</div>
-</div>
-
-# 🎖 Honors and Awards
-- *2026.10* National Scholarship. 
-- *2025.05* China Scholarship Council (CSC) Scholarship for the China-Built High-Level University Consortium Program. 
-- *2024.12* National Third Prize of China Graduate Contest on Smart-city Technology and Creative Design.
-
-# 📖 Educations
-- *2025.11 - present*, Visiting Ph.D., Politecnico di Milano, Milan, Italy. 
-- *2022.09 - present*, Ph.D., Chang'an University, Xi'an, China. 
-- *2018.09 - 2022.06*, Bachelor, Chang'an University, Xi'an, China.
-
-# 🌊 Services
-- IEEE WCCI 2026 Session Chair
-- IEEE Transactions on Circuits and Systems for Video Technology Reviewer 
-- IEEE ICME Reviewer 
-- IEEE IJCNN Reviewer
-- Knowledge-based System Reviewer
-- Pattern Recognition Reviewer
-- PRCV Reviewer
-- ACM MM Reviewer
-- Neurocomputing Reviewer
-- Information Fusion Reviewer
-- Expert Systems with Applications Reviewer
-- Image and Vision Computing Journal Reviewer
-- Computers & Electrical Engineering Reviewer
-
-# 💬 Invited Talks
-- 2026.6.3, University of Twente, “Towards Object-Centric and 3D-Aware Scene Understanding from Monocular Images” (Invited by Prof. Nicola Strisciuglio).
-
-
-# 📧 Mail 
-If you share similar research interests or would like to collaborate with me, please feel free to reach out to me via email:
-- keyuguo@chd.edu.cn **(Main)**
-- 11175869@polimi.it
+<div id="-mail" class="legacy-anchor" aria-hidden="true"></div>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="shell split-section">
+    <div>
+      <h2 id="contact-title">Contact</h2>
+      <p>If you share similar research interests or would like to collaborate, feel free to get in touch.</p>
+    </div>
+    <a class="contact-email" href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }} <span class="arrow" aria-hidden="true">↗</span></a>
+  </div>
+</section>

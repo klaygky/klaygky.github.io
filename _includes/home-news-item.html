@@ -1,0 +1,8 @@
+<li class="news-item">
+  <time datetime="{{ include.item.date }}">{{ include.item.date | append: "-01" | date: "%b %Y" }}</time>
+  <div>
+    <strong>{{ include.item.venue | escape }}</strong>
+    <span>{{ include.item.contribution }} accepted</span>
+    <small>{{ include.item.ranking | escape }}{% if include.item.note %} · {{ include.item.note | escape }}{% endif %}</small>
+  </div>
+</li>

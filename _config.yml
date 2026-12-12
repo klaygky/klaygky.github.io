@@ -7,6 +7,8 @@
 
 # Site Settings
 title                    : "Keyu Guo"
+url                      : "https://klaygky.github.io"
+baseurl                  : ""
 description              : "Major in Traffic Information Engineering and Control, a PhD student at Visual Language Perception (VLP) team, Chang’an University. "
 repository               : "klaygky/klaygky.github.io"
 google_scholar_stats_use_cdn : true
@@ -23,7 +25,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Keyu Guo"
   avatar           : "images/photo.png"
-  bio              : "Ph.D. at Chang'an University. Visiting Ph.D. at Politecnico di Milano."
+  bio              : "Ph.D. student at Chang'an University. Visiting Ph.D. student at Politecnico di Milano (Nov 2025 – Nov 2026)."
   location         : "Xi'an, China. Milan, Italy."
   employer         :
   pubmed           : 
