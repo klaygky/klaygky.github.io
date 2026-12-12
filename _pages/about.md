@@ -16,7 +16,7 @@ redirect_from:
       <p class="hero-field">Computer Vision &amp; Multimodal Learning</p>
     </div>
     <figure class="profile-figure">
-      <img src="{{ '/images/home-portrait.webp' | relative_url }}" alt="Illustrated profile portrait" width="740" height="1110" fetchpriority="high">
+      <img src="{{ site.author.avatar | relative_url }}" alt="Portrait of {{ site.author.name | escape }}" width="768" height="1098" fetchpriority="high">
       <figcaption><span>Xi’an, China</span><span class="location-divider" aria-hidden="true">·</span><span>Milan, Italy</span></figcaption>
     </figure>
     <div class="hero-bio">
