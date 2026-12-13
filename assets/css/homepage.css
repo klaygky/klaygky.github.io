@@ -382,6 +382,21 @@ section[id], main[id], .legacy-anchor { scroll-margin-top: 5.25rem; }
 .timeline--awards li { grid-template-columns: 5rem minmax(0, 1fr); }
 .timeline strong { display: block; color: var(--ink); font-size: 1.07rem; }
 
+.timeline.timeline--education > li {
+  grid-template-columns: clamp(5.5rem, 11vw, 6.75rem) minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(0.75rem, 1.8vw, 1.15rem);
+}
+
+.education-logo {
+  justify-self: center;
+  width: auto;
+  height: auto;
+  max-height: 3rem;
+}
+
+.education-logo--seal { border-radius: 50%; }
+
 .service-grid { margin-top: clamp(1.35rem, 2.85vw, 2.35rem); }
 
 .service-list li {

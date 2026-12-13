@@ -81,18 +81,30 @@ redirect_from:
       <div id="-educations" class="legacy-anchor" aria-hidden="true"></div>
       <section id="education" aria-labelledby="education-title">
         <h2 id="education-title">Education</h2>
-        <ol class="timeline" role="list">
+        <ol class="timeline timeline--education" role="list">
           <li>
-            <span class="entry-date">Nov 2025 – Nov 2026</span>
-            <div><strong>Visiting Ph.D. Student</strong><span>Politecnico di Milano · Milan, Italy</span></div>
+            <img class="education-logo" src="{{ '/images/education/politecnico-di-milano.webp' | relative_url }}" alt="" width="393" height="129" loading="lazy" decoding="async">
+            <div>
+              <span class="entry-date">Nov 2025 – Nov 2026</span>
+              <strong>Visiting Ph.D. Student</strong>
+              <span>Politecnico di Milano · Milan, Italy</span>
+            </div>
           </li>
           <li>
-            <span class="entry-date">Sep 2022 – Present</span>
-            <div><strong>Ph.D. Student</strong><span>Chang’an University · Xi’an, China</span></div>
+            <img class="education-logo education-logo--seal" src="{{ '/images/education/changan-university.webp' | relative_url }}" alt="" width="192" height="192" loading="lazy" decoding="async">
+            <div>
+              <span class="entry-date">Sep 2022 – Present</span>
+              <strong>Ph.D. Student</strong>
+              <span>Chang’an University · Xi’an, China</span>
+            </div>
           </li>
           <li>
-            <span class="entry-date">Sep 2018 – Jun 2022</span>
-            <div><strong>Bachelor’s Degree</strong><span>Chang’an University · Xi’an, China</span></div>
+            <img class="education-logo education-logo--seal" src="{{ '/images/education/changan-university.webp' | relative_url }}" alt="" width="192" height="192" loading="lazy" decoding="async">
+            <div>
+              <span class="entry-date">Sep 2018 – Jun 2022</span>
+              <strong>Bachelor’s Degree</strong>
+              <span>Chang’an University · Xi’an, China</span>
+            </div>
           </li>
         </ol>
       </section>
