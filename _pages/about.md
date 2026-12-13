@@ -48,27 +48,28 @@ redirect_from:
   <div id="-selected-publications" class="legacy-anchor" aria-hidden="true"></div>
   <section class="section publications" id="publications" aria-labelledby="publications-title">
     {% assign journal_rankings = site.data.journal_rankings %}
+    {% assign conference_rankings = site.data.conference_rankings %}
     <div class="section-heading">
       <h2 id="publications-title">Selected publications</h2>
       <div class="publication-links">
         <a class="line-link" href="{{ site.author.googlescholar | escape }}">Full list on Google Scholar <span class="arrow" aria-hidden="true">↗</span></a>
-        <a class="ranking-source" href="{{ journal_rankings.source | escape }}" lang="zh-Hans">{{ journal_rankings.year }} 年中科院升级版大类分区</a>
+        <div class="ranking-sources">
+          <a href="{{ journal_rankings.source | escape }}" lang="zh-Hans">{{ journal_rankings.year }} 年中科院升级版大类分区</a>
+          <a href="{{ conference_rankings.source | escape }}" lang="zh-Hans">{{ conference_rankings.year }} 年 CCF 目录</a>
+        </div>
       </div>
     </div>
     <ul class="paper-list" role="list">
       {% for paper in site.data.home_publications %}
-        {% assign journal_tier = journal_rankings.tiers[paper.venue] %}
         <li>
           <article class="paper">
             <div class="paper-figure">
               <img src="{{ paper.image | relative_url }}" alt="" loading="lazy" decoding="async">
             </div>
             <div class="paper-copy">
-              <p class="paper-venue">
+              <p class="venue-line paper-venue">
                 <span>{{ paper.venue | escape }}</span>
-                {% if journal_tier %}
-                  <span class="paper-rank" lang="zh-Hans">中科院{{ journal_tier }}区</span>
-                {% endif %}
+                {% include venue-rank.html venue=paper.venue %}
               </p>
               <h3>
                 <a href="{{ paper.url | escape }}">

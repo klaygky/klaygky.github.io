@@ -1,0 +1,10 @@
+{%- assign journal_tier = site.data.journal_rankings.tiers[include.venue] -%}
+{%- if journal_tier -%}
+  <span class="venue-rank" data-level="{{ journal_tier }}" lang="zh-Hans">中科院{{ journal_tier }}区</span>
+{%- else -%}
+  {%- assign conference_acronym = include.venue | split: " " | first -%}
+  {%- assign conference_grade = site.data.conference_rankings.grades[conference_acronym] -%}
+  {%- if conference_grade -%}
+    <span class="venue-rank" data-level="{{ conference_grade }}">CCF-{{ conference_grade }}</span>
+  {%- endif -%}
+{%- endif -%}
