@@ -228,6 +228,18 @@ section[id], main[id], .legacy-anchor { scroll-margin-top: 5.25rem; }
 
 .line-link:hover { color: var(--green); border-color: var(--green); }
 
+.publication-links {
+  display: grid;
+  justify-items: end;
+  gap: 0.24rem;
+}
+
+.ranking-source {
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-decoration-color: var(--rule);
+}
+
 .paper-list, .news-list, .timeline, .service-list { list-style: none; }
 
 .paper-list > li { border-top: 1px solid var(--line); }
@@ -264,7 +276,22 @@ section[id], main[id], .legacy-anchor { scroll-margin-top: 5.25rem; }
   font-variant-numeric: tabular-nums;
 }
 
-.paper-venue { margin-bottom: 0.3rem; }
+.paper-venue {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.6rem;
+  margin-bottom: 0.3rem;
+}
+
+.paper-rank {
+  padding-inline: 0.4em;
+  border-radius: 0.16rem;
+  background: var(--wash);
+  font-size: 0.86em;
+  font-weight: 400;
+  white-space: nowrap;
+}
 
 .paper h3 {
   font-size: clamp(1.25rem, 2.45vw, 1.95rem);
@@ -288,20 +315,6 @@ section[id], main[id], .legacy-anchor { scroll-margin-top: 5.25rem; }
 }
 
 .paper-authors strong { color: var(--text); }
-
-.paper--lead {
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: clamp(1.05rem, 3.9vw, 3.5rem);
-  padding-block: clamp(1.1rem, 2.65vw, 2.35rem);
-}
-
-.paper--lead .paper-figure {
-  aspect-ratio: 1.67;
-  order: 0;
-  padding: clamp(0.6rem, 1.75vw, 1.55rem);
-}
-
-.paper--lead .paper-authors { margin-top: 0.75rem; }
 
 .split-section {
   display: grid;
@@ -443,10 +456,10 @@ section[id], main[id], .legacy-anchor { scroll-margin-top: 5.25rem; }
   .location-divider { display: none; }
   .profile-links { column-gap: 0.75rem; }
   .section { padding-block: 2.45rem; }
+  .publication-links { justify-items: start; }
   .split-section, .credentials, .service-grid { grid-template-columns: 1fr; }
   .paper { grid-template-columns: minmax(0, 1fr) minmax(4rem, 29%); gap: 0.65rem; }
   .paper-figure { align-self: start; padding: 0.18rem; }
-  .paper--lead { grid-template-columns: 1fr; gap: 0.8rem; }
   .news-item { grid-template-columns: 4.5rem minmax(0, 1fr); column-gap: 0.55rem; }
   .news-item small { display: block; margin-left: 0; }
   .timeline li { grid-template-columns: 7.1rem minmax(0, 1fr); }
