@@ -228,25 +228,6 @@ section[id], main[id], .legacy-anchor { scroll-margin-top: 5.25rem; }
 
 .line-link:hover { color: var(--green); border-color: var(--green); }
 
-.publication-links {
-  display: grid;
-  justify-items: end;
-  gap: 0.24rem;
-}
-
-.ranking-sources {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 0.2rem 0.75rem;
-}
-
-.ranking-sources a {
-  color: var(--muted);
-  font-size: 0.85rem;
-  text-decoration-color: var(--rule);
-}
-
 .paper-list, .news-list, .timeline, .service-list { list-style: none; }
 
 .paper-list > li { border-top: 1px solid var(--line); }
@@ -488,8 +469,6 @@ section[id], main[id], .legacy-anchor { scroll-margin-top: 5.25rem; }
   .location-divider { display: none; }
   .profile-links { column-gap: 0.75rem; }
   .section { padding-block: 2.45rem; }
-  .publication-links { justify-items: start; }
-  .ranking-sources { justify-content: flex-start; }
   .split-section, .credentials, .service-grid { grid-template-columns: 1fr; }
   .paper { grid-template-columns: minmax(0, 1fr) minmax(4rem, 29%); gap: 0.65rem; }
   .paper-figure { align-self: start; padding: 0.18rem; }

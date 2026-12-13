@@ -47,17 +47,9 @@ redirect_from:
 
   <div id="-selected-publications" class="legacy-anchor" aria-hidden="true"></div>
   <section class="section publications" id="publications" aria-labelledby="publications-title">
-    {% assign journal_rankings = site.data.journal_rankings %}
-    {% assign conference_rankings = site.data.conference_rankings %}
     <div class="section-heading">
       <h2 id="publications-title">Selected publications</h2>
-      <div class="publication-links">
-        <a class="line-link" href="{{ site.author.googlescholar | escape }}">Full list on Google Scholar <span class="arrow" aria-hidden="true">↗</span></a>
-        <div class="ranking-sources">
-          <a href="{{ journal_rankings.source | escape }}" lang="zh-Hans">{{ journal_rankings.year }} 年中科院升级版大类分区</a>
-          <a href="{{ conference_rankings.source | escape }}" lang="zh-Hans">{{ conference_rankings.year }} 年 CCF 目录</a>
-        </div>
-      </div>
+      <a class="line-link" href="{{ site.author.googlescholar | escape }}">Full list on Google Scholar <span class="arrow" aria-hidden="true">↗</span></a>
     </div>
     <ul class="paper-list" role="list">
       {% for paper in site.data.home_publications %}
@@ -137,17 +129,24 @@ redirect_from:
           <li>IEEE Transactions on Circuits and Systems for Video Technology</li>
           <li>Knowledge-Based Systems</li>
           <li>Pattern Recognition</li>
+          <li>Pattern Recognition Letters</li>
           <li>Neurocomputing</li>
           <li>Information Fusion</li>
           <li>Expert Systems with Applications</li>
           <li>Image and Vision Computing</li>
           <li>Computers &amp; Electrical Engineering</li>
+          <li>Biomedical Signal Processing and Control</li>
+          <li>Information Processing in Agriculture</li>
+          <li>Journal of the Franklin Institute</li>
         </ul>
       </section>
       <div class="conference-column">
         <section class="reviewer-group" aria-labelledby="conference-reviewer">
           <h3 id="conference-reviewer">Conference reviewer</h3>
           <ul class="service-list" role="list">
+            <li>AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong></li>
+            <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong></li>
+            <li>IEEE/CVF International Conference on Computer Vision <strong>(ICCV)</strong></li>
             <li>IEEE International Conference on Multimedia and Expo <strong>(ICME)</strong></li>
             <li>International Joint Conference on Neural Networks <strong>(IJCNN)</strong></li>
             <li>Chinese Conference on Pattern Recognition and Computer Vision <strong>(PRCV)</strong></li>
