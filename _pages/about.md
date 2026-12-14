@@ -21,7 +21,7 @@ redirect_from:
     </figure>
     <div class="hero-bio">
       <div class="bio">
-        <p>Hi<span lang="zh-Hans">，大家好，我叫郭柯宇。</span></p>
+        <p>Hi<span lang="zh-Hans">，大家好，我是郭柯宇。</span></p>
         <p>I am a Ph.D. student in <strong>Traffic Information Engineering and Control</strong> at <a href="https://www.chd.edu.cn/">Chang’an University</a> and a member of the <a href="http://vlp.chd.edu.cn/">Visual Language Perception (VLP) Team</a>. I am supervised by <a href="https://js.chd.edu.cn/xxgcxy/shs/main.psp">Prof. Huansheng Song (<span lang="zh-Hans">宋焕生</span>)</a> and co-supervised by <a href="https://js.chd.edu.cn/sjkxyrgzn/ssj102">Prof. Shijie Sun (<span lang="zh-Hans">孙士杰</span>)</a>.</p>
         <p>From November 2025 to November 2026, I was a visiting Ph.D. student at <a href="https://www.polimi.it/en/">Politecnico di Milano</a>. During the visit, I worked with <a href="https://boracchi.faculty.polimi.it/">Prof. Giacomo Boracchi</a> and received support from the <strong>China Scholarship Council (CSC)</strong>.</p>
       </div>
